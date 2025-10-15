@@ -1,1 +1,1 @@
-# Experiment-07-Implementation-of-JK-flipflop-using-verilog
+# Experiment-04-Implementation-of-JK-flipflop-using-verilog
